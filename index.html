@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="hi-Latn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Docs Desk · CA firms ke liye WhatsApp document reminders</title>
+<meta name="description" content="CA firms ke liye WhatsApp system: har client ko document list, polite reminders, auto folders, pending dashboard aur fees ka UPI link. Live demo.">
+<meta property="og:title" content="Docs Desk · Documents ke liye call karna band">
+<meta property="og:description" content="CA firm ka WhatsApp document system. Live demo chalaiye.">
+<meta name="theme-color" content="#0b4f37">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230f6b4a'/%3E%3Cpath d='M20 16h18l8 8v24H20z' fill='%23fff'/%3E%3Cpath d='M26 36l5 5 9-10' stroke='%2325d366' stroke-width='5' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/app.css">
+<script type="importmap">
+{ "imports": {
+  "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+  "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+} }
+</script>
+</head>
+<body>
+
+<!-- ================= LANDING ================= -->
+<div id="landing">
+  <header class="nav">
+    <a class="logo" href="#/"><span class="lgo">✓</span>Docs Desk</a>
+    <nav>
+      <a href="#/" data-act="scroll" data-to="how">Kaise kaam karta hai</a>
+      <a href="#/" data-act="scroll" data-to="roles">Kaun kya karta hai</a>
+      <a href="#/" data-act="scroll" data-to="pricing">Pricing</a>
+      <a class="btn sm" href="#/demo">Live demo →</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-copy">
+      <div class="kicker">CA firms ke liye · WhatsApp pe</div>
+      <h1>Documents ke liye<br><span>call karna band.</span></h1>
+      <p class="lead">Har client ko uski document list WhatsApp pe. Jo nahi aaya, uska polite reminder har 3 din. Har file sahi folder mein. Aapki team sirf filing kare.</p>
+      <div class="cta-row">
+        <a class="btn lg" href="#/demo">Live demo chalaiye →</a>
+        <a class="btn lg ghost" href="#/" data-act="scroll" data-to="how">Kaise kaam karta hai</a>
+      </div>
+      <ul class="hero-points"><li>Koi app nahi, sirf WhatsApp</li><li>Meta-approved messages</li><li>4 hafte mein live</li></ul>
+    </div>
+    <div class="hero-3d" id="hero3d"><div class="fallback">📄 → 📁</div></div>
+  </section>
+
+  <section class="band pains">
+    <div class="wrap">
+      <div class="kicker">Aaj ki pareshani</div>
+      <h2>Har mahine wahi chakkar: maango, yaad dilao, dhoondho.</h2>
+      <div class="grid4">
+        <div class="pc"><span class="pi r">📞</span><b>Ek-ek client ko call</b><p>Staff har client ko alag se yaad dilata hai, aur yaad rakhta hai ki kisko kab bola tha.</p></div>
+        <div class="pc"><span class="pi a">📋</span><b>Kya aaya, kya bacha?</b><p>Excel, notebook ya kisi ke dimaag mein. Ek nazar mein kuch nahi dikhta.</p></div>
+        <div class="pc"><span class="pi b">🗂️</span><b>Documents bikhre hue</b><p>WhatsApp, email, pen drive. Dhoondhne aur naam dene mein alag time.</p></div>
+        <div class="pc"><span class="pi r">⏰</span><b>Aakhri 2 din ki bheed</b><p>Sab deadline pe aata hai. Blurry photo usi din pakdi jaati hai.</p></div>
+      </div>
+      <div class="calendar">
+        <div class="cal-h">Ek mahine ka GST cycle: staff kitne din follow-up mein rehta hai</div>
+        <div class="cal" id="cal"></div>
+        <div class="legend"><span><i class="ch"></i>Documents ke liye follow-up</span><span><i class="du"></i>GSTR-1 (11) aur GSTR-3B (20) deadline</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="how">
+    <div class="wrap">
+      <div class="kicker">Solution</div>
+      <h2>Client ka kaam ruka, toh system yaad dilata hai.</h2>
+      <p class="sub">7 mein se 5 steps apne aap. Aapki team sirf do jagah: jab client 3 reminder ke baad bhi chup hai, aur jab return file karna hai.</p>
+      <ol class="steps">
+        <li><span class="sn">1</span><b>Checklist apne aap</b><p>Har mahine 3 tareekh, har client ko uski apni list.</p><em class="auto">Automatic</em></li>
+        <li><span class="sn">2</span><b>Client WhatsApp pe bhejta hai</b><p>Photo ya PDF, usi chat mein. Ek tap se batata hai kaunsa document.</p><em class="cl">Client</em></li>
+        <li><span class="sn">3</span><b>Photo check</b><p>Dhundhli photo pe turant: "dobara saaf photo bhejiye".</p><em class="auto">Automatic</em></li>
+        <li><span class="sn">4</span><b>Sahi folder, sahi naam</b><p>client / saal / mahina. Pending list update.</p><em class="auto">Automatic</em></li>
+        <li><span class="sn">5</span><b>Har 3 din reminder</b><p>Sirf jo baaki hai. 3 ke baad "Call karna hai" list.</p><em class="auto">Automatic</em></li>
+        <li><span class="sn">6</span><b>Aap return file karte hain</b><p>Ack PDF client ke WhatsApp pe apne aap.</p><em class="you">Aapki team</em></li>
+        <li><span class="sn">7</span><b>Fees ka UPI link</b><p>Pay hote hi entry aapke record mein.</p><em class="auto">Automatic</em></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="band dark">
+    <div class="wrap demo-cta">
+      <div>
+        <div class="kicker">Live demo</div>
+        <h2>Khud chala ke dekhiye. 2 minute.</h2>
+        <p class="sub">13 demo clients, November ka GST cycle. "Agla din" dabaiye aur dekhiye: checklist jaati hai, clients documents bhejte hain, dhundhli photo wapas maangi jaati hai, aur chup clients call list mein aa jaate hain. Phone mein aap khud client bankar bhi bhej sakte hain.</p>
+        <a class="btn lg light" href="#/demo">Demo kholiye →</a>
+      </div>
+      <div class="mini">
+        <div class="mini-bar"><i></i><i></i><i></i><span>Pending documents · Nov 2026</span></div>
+        <div class="mini-k"><div class="k1"><b>9</b>Aa gaye</div><div class="k2"><b>3</b>Reminder</div><div class="k3"><b>2</b>Call karna hai</div></div>
+        <div class="mini-r"><b>Gupta Hardware</b><span class="st r">Call karna hai</span></div>
+        <div class="mini-r"><b>Verma Medicos</b><span class="st b">Saaf photo maangi</span></div>
+        <div class="mini-r"><b>R.K. Textiles</b><span class="st g">Filing ke liye ready</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="roles">
+    <div class="wrap">
+      <div class="kicker">Dashboard</div>
+      <h2>Har kisi ko utna hi, jitna uska kaam.</h2>
+      <div class="roles">
+        <div class="role"><b>Staff</b><p>Pending list, call list, client files, ack upload, client messages ka jawab.</p></div>
+        <div class="role"><b>CA / Owner</b><p>Staff ka sab kuch + clients jodna, Excel/Tally import, VIP ke reminders pause, checklist aur staff logins.</p></div>
+        <div class="role me"><b>Hum (setup + support)</b><p>WhatsApp number, Meta templates, payment keys, reminder schedule. Inhe galat badalne se sab ruk sakta hai, isliye ye hum sambhalte hain.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band soft" id="pricing">
+    <div class="wrap">
+      <div class="kicker">Investment</div>
+      <h2>Reminders se shuru karein, baaki baad mein jodein.</h2>
+      <div class="price-grid">
+        <div class="price"><b>Starter</b><span>Follow-up ka kaam khatam</span><div class="pr">₹25,000 <small>one-time</small></div><div class="pm">+ ₹2,000 / month</div>
+          <ul><li>Client checklist on WhatsApp</li><li>Har 3 din auto reminders</li><li>Pending dashboard</li><li>Auto folders</li></ul></div>
+        <div class="price best"><em>Poora system</em><b>Complete</b><span>Documents se payment tak</span><div class="pr">₹45,000 <small>one-time</small></div><div class="pm">+ ₹3,000 / month</div>
+          <ul><li>Starter ka sab kuch</li><li>Blurry photo check</li><li>Filing ke baad ack client ko</li><li>Fees ka UPI link + payment record</li></ul></div>
+      </div>
+      <p class="fine">Final quote aapke clients ki sankhya dekh kar. Monthly mein hosting, chhote badlav aur support. Meta ke WhatsApp message charges alag (lagbhag 12-15 paise per message, approximate).</p>
+      <div class="weeks">
+        <div><span>Week 1</span><b>Setup</b><p>WhatsApp number, Meta verification, client list import</p></div>
+        <div><span>Week 2</span><b>Build</b><p>Checklist, reminders, dashboard, folders</p></div>
+        <div><span>Week 3</span><b>Pilot</b><p>10-15 clients pe test, wording theek</p></div>
+        <div class="live"><span>Week 4</span><b>Live ✅</b><p>Saare clients, UPI fees, staff training</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band contact">
+    <div class="wrap ct">
+      <img src="assets/me.png" alt="Shubham Chauhan">
+      <div>
+        <h2>15 minute ka live demo, aapke clients ke example ke saath.</h2>
+        <p>Mujhse baat karne ke liye:</p>
+        <div class="cta-row">
+          <a class="btn lg" href="https://wa.me/919315884679?text=Namaste%2C%20mujhe%20CA%20documents%20system%20ka%20demo%20chahiye" target="_blank" rel="noopener">WhatsApp kariye</a>
+          <a class="btn lg ghost" href="mailto:dev2shubham@gmail.com">dev2shubham@gmail.com</a>
+        </div>
+      </div>
+    </div>
+  </section>
+  <footer class="foot">Docs Desk demo · Shubham Chauhan · Demo ka saara data sirf aapke browser mein rehta hai.</footer>
+</div>
+
+<!-- ================= DEMO ================= -->
+<div id="demo" hidden>
+  <header class="dtop">
+    <a class="logo" href="#/"><span class="lgo">✓</span><span class="hide-s">Docs Desk</span></a>
+    <div class="date" id="d-date"></div>
+    <div class="tctl">
+      <button class="btn sm" data-act="next">Agla din ▶</button>
+      <button class="btn sm ghost" data-act="next3">+3 din ⏩</button>
+      <button class="btn sm ghost" id="d-auto" data-act="auto">▶ Auto-play</button>
+    </div>
+    <label class="rolesel"><span class="hide-s">Aap kaun:</span>
+      <select id="d-role" data-act="role"><option value="staff">Staff</option><option value="owner">CA / Owner</option><option value="super">Super-admin</option></select>
+    </label>
+    <button class="btn sm ghost" data-act="reset" title="Demo reset">↺<span class="hide-s"> Reset</span></button>
+  </header>
+  <div class="dbody">
+    <nav class="dnav" id="d-nav"></nav>
+    <main class="dmain" id="d-main"></main>
+    <aside class="dphone">
+      <div class="ph-top">
+        <label>Client ka phone<select id="p-select" data-act="pick-chat"></select></label>
+        <p id="p-sub"></p>
+      </div>
+      <div class="phone">
+        <div class="ph-screen">
+          <div class="wa-h"><span class="av">CA</span><div><b>Mehta &amp; Associates</b><small>Business account · demo</small></div></div>
+          <div class="chat" id="p-chat"></div>
+          <div class="sheet" id="p-sheet"></div>
+          <div class="quick"><button data-act="quick" data-t="Mujhe call kar lijiye please">"Call kar lijiye"</button><button data-act="quick" data-t="Kal tak bhej dunga">"Kal bhejta hoon"</button><button data-act="quick" data-t="STOP">STOP</button></div>
+          <form class="composer" data-act="send-text" onsubmit="setTimeout(()=>this.reset())">
+            <button type="button" class="clip" data-act="sheet" title="Document bhejiye">📎</button>
+            <input name="t" placeholder="Message likhiye" autocomplete="off">
+            <button class="send" title="Bhejiye">➤</button>
+          </form>
+        </div>
+      </div>
+    </aside>
+  </div>
+  <div class="mtabs"><button data-act="mtab" data-v="dash">📊 Dashboard</button><button data-act="mtab" data-v="phone">💬 Client phone</button></div>
+  <aside class="drawer" id="drawer"></aside>
+</div>
+
+<div class="modal" id="modal"></div>
+<div class="toasts" id="toasts"></div>
+
+<script>
+  // GST month strip on the landing page
+  (function () {
+    var c = document.getElementById('cal'); if (!c) return; var h = '';
+    for (var d = 1; d <= 31; d++) h += '<div class="' + (d === 11 || d === 20 ? 'du' : (d >= 2 && d <= 19 ? 'ch' : '')) + '">' + d + '</div>';
+    c.innerHTML = h;
+  })();
+</script>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>
