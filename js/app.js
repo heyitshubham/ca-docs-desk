@@ -85,9 +85,9 @@ function renderDemo() {
     + `<div class="nav-foot"><b>${esc(E.FIRM.name)}</b><span>${ROLE_NAMES[S.ui.role]}</span></div>`;
   const views = { dash: viewDash, inbox: viewInbox, folders: viewFolders, clients: viewClients, settings: viewSettings, admin: viewAdmin };
   $('#d-main').innerHTML = views[S.ui.view]();
+  document.body.dataset.mtab = S.ui.mobileTab; // before renderPhone, so the chat is visible when it scrolls to the newest message
   renderPhone();
   renderDrawer();
-  document.body.dataset.mtab = S.ui.mobileTab;
 }
 
 function svgI(n) {
